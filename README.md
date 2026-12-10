@@ -15,9 +15,7 @@ A compact 60×90 mm industrial-grade RFID reader built on a 4-layer PCB, integra
   * **50 Ohm** single-ended traces for the 13.56 MHz RF antenna feedline and 50 MHz RMII clock.
 * **Domain Isolation & EMI Mitigation:** Partitioned high-voltage 48V PoE power, high-speed digital logic, and sensitive 13.56 MHz RF sections with solid ground referencing to minimize crosstalk and radiated EMI.
 * **High-Density Dual-Side Assembly:** Achieved a compact 60×90 mm form factor using dual-side SMD component placement while maintaining manufacturing clearances.
-* **Schematic Audit & Custom Libraries:** Audited source schematics to resolve BOM-to-schematic discrepancies, created custom IPC-compliant footprints from datasheets for 0.4 mm pitch FPC connectors, and verified Gerber/CAM files in **ViewMate**.
 
 ## 3. Repository Structure
 * `/Hardware_Altium`: Native Altium Designer project files (`.PrjPcb`, `.SchDoc`, `.PcbDoc`) and custom component libraries.
 * `/Docs`: Full multi-page schematic exported in PDF format.
-* `/Fabrication`: Production-ready Gerber archive, BOM, and Pick-and-Place (CPL) files.
